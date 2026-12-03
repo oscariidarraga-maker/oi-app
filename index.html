@@ -9,9 +9,13 @@
     <meta property="og:title" content="DocuPreserve AI - Extracción Documental Experta" />
     <meta property="og:description" content="Extracción auditable de historias laborales (Colpensiones, Porvenir, Protección, Skandia) al modelo IBL de OI PENSURANCE." />
     <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+      // Letra corporativa en toda la aplicación (también en los controles de Tailwind)
+      tailwind.config = { theme: { extend: { fontFamily: { sans: ['"Century Gothic"', 'CenturyGothic', 'AppleGothic', '"Avenir Next"', 'sans-serif'], mono: ['"Century Gothic"', 'CenturyGothic', 'AppleGothic', '"Avenir Next"', 'sans-serif'] } } } };
+    </script>
     <style>
-      body { font-family: 'Inter', sans-serif; }
+      html, body, button, input, select, textarea, table, .font-mono, .font-sans { font-family: 'Century Gothic', CenturyGothic, AppleGothic, 'Avenir Next', sans-serif; }
+      .font-mono { font-variant-numeric: tabular-nums; }
       @media print {
         @page { size: A4; margin: 10mm; }
         html, body { background: #fff !important; }
@@ -41,7 +45,7 @@
   }
 }
 </script>
-  <script type="module" crossorigin src="./assets/index-DZMHmQri.js"></script>
+  <script type="module" crossorigin src="./assets/index-B-MmwjtW.js"></script>
 </head>
   <body class="bg-slate-50 text-slate-900 antialiased">
     <div id="root"></div>
