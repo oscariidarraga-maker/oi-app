@@ -25,6 +25,10 @@
         .print-plain { box-shadow: none !important; border: 0 !important; }
         .page-break { break-before: page; }
         section, table, svg { break-inside: avoid; }
+        section:has(tbody > tr:nth-child(13)), table:has(tbody > tr:nth-child(13)) { break-inside: auto; }
+        tr { break-inside: avoid; }
+        thead { display: table-header-group; }
+        h2, h3 { break-after: avoid; }
       }
     </style>
 
@@ -45,7 +49,7 @@
   }
 }
 </script>
-  <script type="module" crossorigin src="./assets/index-CWaJ6mbZ.js"></script>
+  <script type="module" crossorigin src="./assets/index-BNzM3JqT.js"></script>
 </head>
   <body class="bg-slate-50 text-slate-900 antialiased">
     <div id="root"></div>
